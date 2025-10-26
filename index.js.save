@@ -1,0 +1,80 @@
+// Import the readline-sync package
+const readlineSync= require("readline-sync");
+
+// Create a variable to store the password
+let password;
+
+// Use a do-while loop so it always asks at Least once
+do {password = readlineSync.question("Enter a password: ");
+
+// Check all password rules
+const hasMinLength = password.length > = 8;
+const hasUpppercase =/[A-Z]/.test(password);
+
+if (!hasMinLength || !hasUppercase || !hasNumber) {
+    console.log("X Password does not meet all requirements. Try again!\n");
+
+}
+} while (password.length < 8 || !/[A-Z]/test.dotAll(password) || !/[0-9]/.test(password));
+console.log("checkmark Password accepted! You have successfully set your password.");
+^U
+  GNU nano 8.5                                   index.js                                    Modified
+// Import the readline-sync package
+const readlineSync= require("readline-sync");
+
+// Create a variable to store the password
+let password;
+
+// Use a do-while loop so it always asks at Least once
+do {password = readlineSync.question("Enter a password: ");
+
+// Check all password rules
+const hasMinLength = password.length > = 8;
+const hasUpppercase =/[A-Z]/.test(password);
+
+if (!hasMinLength || !hasUppercase || !hasNumber) {
+    console.log("X Password does not meet all requirements. Try again!\n");
+
+}
+} while (password.length < 8 || !/[A-Z]/test.dotAll(password) || !/[0-9]/.test(password));
+console.log("checkmark Password accepted! You have successfully set your password.");
+^U
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^G Help       ^O Write Out  ^F Where Is   ^K Cut        ^T Execute    ^C Location   M-U Undo
+^X Exit       ^R Read File  ^\ Replace    ^U Paste      ^J Justify    ^/ Go To Line M-E Redo
+^X
+
+
